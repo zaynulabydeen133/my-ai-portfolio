@@ -200,7 +200,7 @@ const TYPING_WORDS = [
 
 function Hero() {
   const [wordIdx, setWordIdx] = useState(0);
-  const [text, setText] = useState("");
+  const [text, setText] = useState(TYPING_WORDS[0]);
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
@@ -269,7 +269,9 @@ function Hero() {
             className="mt-6 flex items-center gap-3 font-display text-2xl md:text-3xl"
           >
             <span className="text-muted-foreground">I build</span>
-            <span className="rounded-lg glass px-3 py-1 text-gradient font-semibold">
+            <span className="rounded-lg glass px-3 py-1 neon-glow font-semibold">
+              {/* <span className="rounded-lg glass px-3 py-1 text-gradient font-semibold"></span> */}
+              {/* <span className="rounded-lg bg-red-500 text-white px-3 py-1 font-semibold"></span> */}
               {text}
               <span className="ml-0.5 inline-block h-6 w-[2px] bg-accent align-middle" style={{ animation: "typing-cursor 0.9s infinite" }} />
             </span>
@@ -1319,8 +1321,8 @@ function Contact() {
           </p>
           <div className="space-y-3">
             {[
-              { icon: Mail, label: "zain@ai-automations.dev" },
-              { icon: Phone, label: "+1 (555) 010-4021" },
+              { icon: Mail, label: "zaynulabydeen133@gmail.com" },
+              { icon: Phone, label: "+92 (333) 306-9422" },
               { icon: Globe, label: "Available worldwide · Remote" },
             ].map((c) => (
               <div key={c.label} className="flex items-center gap-3 glass rounded-xl p-3">
@@ -1428,7 +1430,7 @@ function Footer() {
         <div>
           <div className="text-xs uppercase tracking-widest text-muted-foreground">Contact</div>
           <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
-            <li>zain@ai-automations.dev</li>
+            <li>zaynulabydeen133@gmail.com</li>
             <li>Book discovery call</li>
             <li>Remote · Worldwide</li>
           </ul>
